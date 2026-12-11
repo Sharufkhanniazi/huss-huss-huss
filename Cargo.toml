@@ -1,0 +1,11 @@
+[package]
+name = "huss-engine"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+opencv = { version = "0.102.0", features = ["clang-runtime"] }
+ort = "2.0.0-rc.10"
+ndarray = "0.17.2"
+rodio = "0.23.0"
+ab_glyph = "0.2.33"
